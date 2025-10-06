@@ -3,8 +3,7 @@
 #include<iostream>
 #include<conio.h>
 #include<windows.h>
-#include"level1.h"
-#include"level2.h"
+#include "juego.h"
 
 using namespace std;
 
